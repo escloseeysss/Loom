@@ -1,0 +1,16 @@
+modal-over-list-120-day.png 0 of 707200 pixels differ 
+modal-over-list-120-night.png 0 of 707200 pixels differ 
+modal-over-list-180-day.png 0 of 707200 pixels differ 
+modal-over-list-180-night.png 0 of 707200 pixels differ 
+modal-over-list-240-day.png 0 of 707200 pixels differ 
+modal-over-list-240-night.png 0 of 707200 pixels differ 
+modal-over-list-60-day.png 0 of 707200 pixels differ 
+modal-over-list-60-night.png 554 of 707200 pixels differ [28,301]..[96,1286], max delta 54
+player-morph-glass-120-day.png 0 of 707200 pixels differ 
+player-morph-glass-120-night.png 0 of 707200 pixels differ 
+player-morph-glass-180-day.png 148 of 707200 pixels differ [28,168]..[41,184], max delta 41
+player-morph-glass-180-night.png 347 of 707200 pixels differ [71,1217]..[134,1228], max delta 14
+player-morph-glass-240-day.png 271 of 707200 pixels differ [28,455]..[41,1231], max delta 42
+player-morph-glass-240-night.png 0 of 707200 pixels differ 
+player-morph-glass-60-day.png 0 of 707200 pixels differ 
+player-morph-glass-60-night.png 0 of 707200 pixels differ 

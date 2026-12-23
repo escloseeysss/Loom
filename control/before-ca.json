@@ -1,0 +1,266 @@
+{
+  "backend" : "ca",
+  "commit" : "8c2a6c9",
+  "frames" : 240,
+  "framesPerSecond" : 120,
+  "machine" : {
+    "cores" : 10,
+    "load" : 2.273,
+    "model" : "Apple M4",
+    "optimized" : true,
+    "scale" : 2,
+    "system" : "Version 27.3 (Build 26C62)"
+  },
+  "runs" : 2,
+  "scenarios" : {
+    "modal-over-list" : {
+      "commitMs" : {
+        "max" : 3.305,
+        "p50" : 0.097,
+        "p95" : 0.655,
+        "p99" : 2.004
+      },
+      "commitsPerFrame" : 0.629,
+      "cpuMs" : {
+        "max" : 8.63,
+        "p50" : 0.287,
+        "p95" : 3.006,
+        "p99" : 5.838
+      },
+      "createdLayers" : 1237,
+      "droppedFrames" : 2,
+      "effectLayers" : 1,
+      "evaluations" : 4999.5,
+      "frameMs" : {
+        "max" : 9.192,
+        "p50" : 0.265,
+        "p95" : 3.137,
+        "p99" : 6.336
+      },
+      "framesOverBudget" : 2,
+      "gpuMsPerFrame" : 0,
+      "grownMegabytes" : 6.453,
+      "heapBlocksPerFrame" : {
+        "max" : 7888,
+        "p50" : 15,
+        "p95" : 855,
+        "p99" : 2749
+      },
+      "heapKilobytesPerFrame" : {
+        "max" : 2733.641,
+        "p50" : 0.938,
+        "p95" : 264.063,
+        "p99" : 654.438
+      },
+      "layers" : 1361,
+      "layoutMs" : {
+        "max" : 2.869,
+        "p50" : 0.007,
+        "p95" : 0.503,
+        "p99" : 1.487
+      },
+      "maxCommitsInFrame" : 2,
+      "maxSubmissionsInFrame" : 0,
+      "measures" : 4092,
+      "megaInstructions" : {
+        "max" : 44.382,
+        "p50" : 0.4,
+        "p95" : 8.923,
+        "p99" : 23.508
+      },
+      "mirrorMs" : {
+        "max" : 0,
+        "p50" : 0,
+        "p95" : 0,
+        "p99" : 0
+      },
+      "paintedLayers" : 2142,
+      "peakMegabytes" : 75.735,
+      "perRun" : [
+        {
+          "frameMs" : 0.939,
+          "frameP95Ms" : 3.477,
+          "gpuMs" : 0,
+          "megaCycles" : 3.136,
+          "megaInstructions" : 3.52,
+          "millijoules" : 0.639,
+          "peakMegabytes" : 74.892,
+          "steadyMegabytes" : 73.454
+        },
+        {
+          "frameMs" : 0.99,
+          "frameP95Ms" : 3.476,
+          "gpuMs" : 0,
+          "megaCycles" : 3.011,
+          "megaInstructions" : 3.522,
+          "millijoules" : 0.486,
+          "peakMegabytes" : 76.579,
+          "steadyMegabytes" : 75.173
+        }
+      ],
+      "prepareMs" : {
+        "max" : 5.164,
+        "p50" : 0.031,
+        "p95" : 1.538,
+        "p99" : 3.742
+      },
+      "rasterizedTexts" : 97,
+      "runLoopMs" : {
+        "max" : 0.26,
+        "p50" : 0.044,
+        "p95" : 0.083,
+        "p99" : 0.185
+      },
+      "settled" : [
+        {
+          "grownMegabytes" : 0,
+          "peakMegabytes" : 75.454
+        },
+        {
+          "grownMegabytes" : 0,
+          "peakMegabytes" : 75.345
+        }
+      ],
+      "submissions" : 0,
+      "submissionsPerFrame" : 0,
+      "submitMs" : {
+        "max" : 0,
+        "p50" : 0,
+        "p95" : 0,
+        "p99" : 0
+      },
+      "textLayouts" : 406.5,
+      "updateMs" : {
+        "max" : 1.234,
+        "p50" : 0.022,
+        "p95" : 0.572,
+        "p99" : 1.05
+      }
+    },
+    "player-morph-glass" : {
+      "commitMs" : {
+        "max" : 0.997,
+        "p50" : 0.124,
+        "p95" : 0.663,
+        "p99" : 0.917
+      },
+      "commitsPerFrame" : 0.879,
+      "cpuMs" : {
+        "max" : 5.821,
+        "p50" : 0.477,
+        "p95" : 3.526,
+        "p99" : 4.714
+      },
+      "createdLayers" : 344,
+      "droppedFrames" : 0,
+      "effectLayers" : 3,
+      "evaluations" : 2235,
+      "frameMs" : {
+        "max" : 6.058,
+        "p50" : 0.448,
+        "p95" : 3.87,
+        "p99" : 5.011
+      },
+      "framesOverBudget" : 0,
+      "gpuMsPerFrame" : 0,
+      "grownMegabytes" : 4.281,
+      "heapBlocksPerFrame" : {
+        "max" : 3312,
+        "p50" : 21,
+        "p95" : 839,
+        "p99" : 1238
+      },
+      "heapKilobytesPerFrame" : {
+        "max" : 679.266,
+        "p50" : 1.609,
+        "p95" : 272.313,
+        "p99" : 416.875
+      },
+      "layers" : 746,
+      "layoutMs" : {
+        "max" : 2.83,
+        "p50" : 0.041,
+        "p95" : 1.474,
+        "p99" : 2.12
+      },
+      "maxCommitsInFrame" : 2,
+      "maxSubmissionsInFrame" : 0,
+      "measures" : 2202,
+      "megaInstructions" : {
+        "max" : 19.628,
+        "p50" : 0.6,
+        "p95" : 8.361,
+        "p99" : 11.159
+      },
+      "mirrorMs" : {
+        "max" : 0,
+        "p50" : 0,
+        "p95" : 0,
+        "p99" : 0
+      },
+      "paintedLayers" : 1340,
+      "peakMegabytes" : 73.048,
+      "perRun" : [
+        {
+          "frameMs" : 1.017,
+          "frameP95Ms" : 3.962,
+          "gpuMs" : 0,
+          "megaCycles" : 2.286,
+          "megaInstructions" : 2.819,
+          "millijoules" : 0.249,
+          "peakMegabytes" : 72.079,
+          "steadyMegabytes" : 70.688
+        },
+        {
+          "frameMs" : 1.012,
+          "frameP95Ms" : 3.872,
+          "gpuMs" : 0,
+          "megaCycles" : 2.259,
+          "megaInstructions" : 2.816,
+          "millijoules" : 0.262,
+          "peakMegabytes" : 74.017,
+          "steadyMegabytes" : 72.642
+        }
+      ],
+      "prepareMs" : {
+        "max" : 3.417,
+        "p50" : 0.064,
+        "p95" : 1.544,
+        "p99" : 2.558
+      },
+      "rasterizedTexts" : 162,
+      "runLoopMs" : {
+        "max" : 0.358,
+        "p50" : 0.054,
+        "p95" : 0.086,
+        "p99" : 0.107
+      },
+      "settled" : [
+        {
+          "grownMegabytes" : 0,
+          "peakMegabytes" : 74.407
+        },
+        {
+          "grownMegabytes" : 0,
+          "peakMegabytes" : 74.282
+        }
+      ],
+      "submissions" : 0,
+      "submissionsPerFrame" : 0,
+      "submitMs" : {
+        "max" : 0,
+        "p50" : 0,
+        "p95" : 0,
+        "p99" : 0
+      },
+      "textLayouts" : 409,
+      "updateMs" : {
+        "max" : 0.469,
+        "p50" : 0.028,
+        "p95" : 0.241,
+        "p99" : 0.345
+      }
+    }
+  },
+  "schema" : 1
+}
